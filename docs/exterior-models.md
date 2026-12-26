@@ -63,7 +63,7 @@ terrain, sky drawing, and shadows.
 Registration may remain geometry lettering. For baked lettering, `registration.surface` declares
 the body-space X/Z patch, mesh node, letter height, linear background color hint, and ink color. The
 `Scene::set_registration` uses the atlas painter when this surface is declared, through the
-same API and cache/reset path as main f066ed5. It rasterizes the original stroke glyphs through
+same API and cache/reset path as main 1626240. It rasterizes the original stroke glyphs through
 the model's UVs over the baked default at all three LODs. Normal, AO, roughness, and emissive
 images stay intact; clearing an override restores the immutable original asset. The painter
 samples clean paint within the declared patch to match the actual baked colour, falling back
@@ -177,7 +177,7 @@ pack environment to repeat the CPU registration check. To capture a custom numbe
 `FLIGHTCRAFT_PROOF_REGISTRATION=N824RX` and select a separate proof output directory. Leave
 that variable unset for default-livery comparisons.
 
-The engine worktree is now based on main **8995d43**, including merged engine work **82e9ecb**.
+The engine worktree is now based on main **9cdf31b**, including merged engine work **0d4f927**.
 The earlier rebase handoff is complete. Canopy changes remain uncommitted in the engine and external
 pack worktrees. The accepted V10 installation and proofs are described below. Full workspace CI
 remains a pre-commit requirement; hardware-GPU performance has not been measured.

@@ -1,7 +1,7 @@
 # Public-data scenery and the local 3D Tiles provider
 
 This implements the public-data acquisition and reconstruction stages of
-[the source plan on main](https://github.com/flightcraft-sim/flightcraft/blob/377c5c026576d2c27f222c2dfaa4b5825992e423/docs/scenery-sources.md).
+[the source plan on main](https://github.com/flightcraft-sim/flightcraft/blob/cd4ec40260eb6b4b8bdfce0fc42ef69a6b38af29/docs/scenery-sources.md).
 It is **not yet the completed photoreal golden sample**. Generated imagery and terrain, imported
 city models, lidar-derived buildings, and streaming adapters all use OGC 3D Tiles 1.1 with glTF 2.0 content.
 There is no second proprietary scenery tile format.
